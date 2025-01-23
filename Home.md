@@ -2,7 +2,9 @@ Ce document représente le contexte et l'historique du projet de plateforme 1Jeu
 
 ## Le produit
 
-Ce produit est incubé par [La Ruche numérique](https://beta.gouv.fr/incubateurs/agriculture.html) qui est l'incubateur du [Ministère de la culture](https://agriculture.gouv.fr).
+Il est incubé par [La Ruche numérique](https://beta.gouv.fr/incubateurs/agriculture.html), l'incubateur du [Ministère de la culture](https://agriculture.gouv.fr).
+
+C'est un produit en mode [Startups d'État](https://beta.gouv.fr/startups/) du [programme BetaGouv](https://beta.gouv.fr/) : https://beta.gouv.fr/startups/1-jeune-1-arbre.html
 
 ## L'équipe 
 
@@ -10,7 +12,7 @@ Composée de :
 - Pierre Truchetet en tant qu'intrapreneur
 - Mélanie Briant en poste de coach
 - Vincent Agnano pour le conseil numérique
-- Laurent Barat pour l'accompagnement en UX Design
+- Laurent Barbat pour l'accompagnement en UX Design
 
 L'équipe se rencontre en visio sur [l'outils Webconf](https://webconf.numerique.gouv.fr/1jeune1arbre2024) chaque lundi matin pour préparer la semaine et chaque jeudi matin pour faire un point d'avancement.
 Les réunions durent 30 minutes à 1 heure.
