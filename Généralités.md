@@ -1,3 +1,30 @@
 Ce document représente le contexte et l'historique du projet de plateforme 1Jeune1Arbre.
 
-À quoi ressemble cette platerforme ?
+## Le produit
+
+Ce produit est incubé par [La Ruche numérique](https://beta.gouv.fr/incubateurs/agriculture.html), [incubateur du Ministère de la culture](https://agriculture.gouv.fr).
+
+## L'équipe 
+
+Composée de :
+- Pierre Truchetet en tant qu'intrapreneur
+- Mélanie Briant en poste de coach
+- Vincent Agnano pour le conseil numérique
+- Laurent Barat pour l'accompagnement en UX Design
+
+L'équipe se rencontre en visio sur [l'outils Webconf](https://webconf.numerique.gouv.fr/1jeune1arbre2024) chaque lundi matin pour préparer la semaine et chaque jeudi matin pour faire un point d'avancement.
+Les réunions durent 30 minutes à 1 heure.
+
+Nous échangeons quotidiennement sur [le Mattermost de l'incubateur](https://mattermost.incubateur.net/ruche/channels/1-jeune-1-arbre).
+
+Chaque mois nous nous rencontrons en présentiel dans les locaux de l'incubateur pendant 1/2 journée à 1 journée.
+Nous avons décidé de se réunir tant que possible les lendemains des séminaires BetaGouv afin de minimiser les déplacements des personnes éloignées géographiquement.
+
+Nous animons également une retro mensuelle afin de vérifier notre avancement d'équipe et de produit.
+
+
+## L'organisation
+
+L'ensemble de la documentation du quotidien, les tableaux d'avancement de projet, les notes ainsi que les retours d'entretiens utilisateurs sont mis à jour sur [le Notion de l'incubateur](https://www.notion.so/incubateur-masa/).
+
+Un [Miro](https://miro.com/app/board/uXjVKToVqkM=/) est également disponible pour animer les retrospectives et partager les idées et visions.
