@@ -30,3 +30,5 @@ Nous animons également une retro mensuelle afin de vérifier notre avancement d
 L'ensemble de la documentation du quotidien, les tableaux d'avancement de projet, les notes ainsi que les retours d'entretiens utilisateurs sont mis à jour sur [le Notion de l'incubateur](https://www.notion.so/incubateur-masa/).
 
 Un [Miro](https://miro.com/app/board/uXjVKToVqkM=/) est également disponible pour animer les retrospectives et partager les idées et visions.
+[Archivage du Miro en PDF](https://github.com/user-attachments/files/18519891/1.jeune.1.arbre.pdf)
+
