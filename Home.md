@@ -10,7 +10,7 @@ C'est un produit en mode [Startups d'État](https://beta.gouv.fr/startups/) du [
 
 Composée de :
 - Pierre Truchetet en tant qu'Intrapreneur
-- Mélanie Briant en poste de Coach
+- Mélanie Briand en poste de Coach
 - Vincent Agnano pour le Conseil en développement numérique
 - Laurent Barbat pour l'Accompagnement en UX Design
 
