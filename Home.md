@@ -2,7 +2,7 @@ Ce document représente le contexte et l'historique du projet de plateforme 1Jeu
 
 ## Le produit
 
-Il est incubé par [La Ruche numérique](https://beta.gouv.fr/incubateurs/agriculture.html), l'incubateur du [Ministère de la culture](https://agriculture.gouv.fr).
+Il est incubé par l'incubateur du [Ministère de la culture](https://agriculture.gouv.fr) : [La Ruche numérique](https://beta.gouv.fr/incubateurs/agriculture.html).
 
 C'est un produit en mode [Startups d'État](https://beta.gouv.fr/startups/) du [programme BetaGouv](https://beta.gouv.fr/) : https://beta.gouv.fr/startups/1-jeune-1-arbre.html
 
