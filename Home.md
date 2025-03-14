@@ -9,10 +9,10 @@ C'est un produit en mode [Startups d'État](https://beta.gouv.fr/startups/) du [
 ## L'équipe 
 
 Composée de :
-- Pierre Truchetet en tant qu'Intrapreneur
-- Mélanie Briand en poste de Coach
-- Vincent Agnano pour le Conseil en développement numérique
-- Laurent Barbat pour l'Accompagnement en UX Design
+- [Pierre Truchetet](https://www.linkedin.com/in/pierre-truchetet-3108a81b6/) en tant qu'Intrapreneur
+- [Mélanie Briand](https://www.linkedin.com/in/m%C3%A9laniebriand/) en poste de Coach
+- [Vincent Agnano](https://www.linkedin.com/in/vincent-agnano/) pour le Conseil en développement numérique
+- [Laurent Barbat](https://www.linkedin.com/in/laurentbarbat/) pour l'Accompagnement en _User Research_
 
 L'équipe se rencontre en visio sur [l'outils Webconf](https://webconf.numerique.gouv.fr/1jeune1arbre2024) chaque lundi matin pour préparer la semaine et chaque jeudi matin pour faire un point d'avancement.
 Les réunions durent 30 minutes à 1 heure.
